@@ -1,0 +1,7 @@
+USER = ljwf69 (Antriksh Singh),
+ALGORITHM CODE = SA, NAME OF CITY-FILE = AISearchfile017.txt,
+SIZE = 17, TOUR LENGTH = 1552,
+8,14,12,6,10,0,15,3,13,2,11,4,7,16,9,1,5,
+NOTE = 
+RUN-TIME = 16.5 seconds.
+CERTIFICATE = 820.

@@ -1,0 +1,7 @@
+USER = ljwf69 (Antriksh Singh),
+ALGORITHM CODE = GA, NAME OF CITY-FILE = AISearchfile026.txt,
+SIZE = 26, TOUR LENGTH = 1601,
+20,12,7,4,24,8,2,17,22,10,15,19,23,13,18,3,5,0,16,25,1,21,6,14,11,9,
+NOTE = The parameter values are 'max_it' = None and 'pop_size' = None.
+RUN-TIME = 49.2 seconds.
+CERTIFICATE = 930.
